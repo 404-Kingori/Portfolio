@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King'ori's Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Particle Canvas (spans entire page) -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hi, I'm <span class="typing">King'ori</span></h1> <br><br>
+      <p>Building the Future with Code, Strength & Stories</p><br><br>
+      <a href="#about" class="cta-btn">Learn About Me</a>
+    </div>
+  </section>
+<hr>
+  <!-- About Me Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="Me.jpg" alt="King'ori's headshot" class="profile-img">
+      <div class="bio">
+        <p>I’m King’ori, a developer based in Kenya, I just try to create clean, functional web experiences that balance thoughtful design with   practical code. I’m also driven by curiosity and the thrill of turning ideas into digital reality — whether it’s building smooth interfaces or exploring the edges of modern tech.
+        Outside the screen, I’m at the very start of my calisthenics journey — training indoors, one push-up at a time. It’s less about being perfect and more about building discipline, strength, and showing up.
+        I’m also a writer at heart. I share thoughts, stories, and lessons on Medium, where I explore the intersections of tech, creativity, and personal growth.
+        When I’m not coding, training, or writing, I’m probably tinkering with a new idea — always looking for new ways to create, learn, and grow.</p>
+        <div class="links">
+          <a href="kingori.cv.docx" download class="cv-btn" aria-label="Download King'ori's CV">Download My CV</a>
+          <a href="https://medium.com/@peykingori" target="_blank" rel="noopener" class="medium-btn" aria-label="King'ori's Medium Blog">Read My Medium</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/mqabrvpd" method="POST" id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required aria-label="Name">
+      <input type="email" name="_replyto" placeholder="Your Email" required aria-label="Email">
+      <textarea name="message" placeholder="Your Message" required aria-label="Message"></textarea>
+      <input type="text" name="_gotcha" class="gotcha-field" placeholder="Leave this field empty" title="Anti-spam field (leave blank)">
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
